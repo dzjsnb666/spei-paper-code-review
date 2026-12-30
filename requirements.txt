@@ -1,0 +1,11 @@
+numpy
+scipy
+h5py
+matplotlib
+cartopy
+regionmask
+scikit-learn
+tqdm
+
+# Training, inference and IG execution also require torch, timm and OpenSTL.
+# Install the versions used by the original experiment environment when confirmed.
